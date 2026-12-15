@@ -1,0 +1,202 @@
+@font-face {
+  font-family: 'FuturaLT';
+  src: url('./fonts/futuralt_bold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'FuturaDemiC';
+  src: url('./fonts/futurademic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+body {
+  background-color: #080722;
+  color: #ffffff;
+  font-family: 'FuturaDemiC', 'Segoe UI', Arial, sans-serif;
+  padding: 28px;
+}
+
+.v-container {
+  max-width: 1212px;
+  margin: 0 auto;
+  background-color: #080722;
+}
+
+/* Шапка */
+.v-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.v-logo {
+  font-family: 'FuturaLT', 'Futura LT', 'Futura', sans-serif;
+  font-size: 64px;
+  line-height: 1;
+  letter-spacing: -0.5px;
+}
+
+.v-logo-white {
+  color: #ffffff;
+}
+
+.v-logo-accent {
+  color: #7878ff;
+}
+
+.v-bpm-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #1f1b59;
+  border: 1px solid #9090ed;
+  border-radius: 20px;
+  padding: 12px 20px;
+  font-family: 'FuturaDemiC', sans-serif;
+  font-size: 20px;
+  line-height: 1.2;
+  cursor: text;
+}
+
+.v-bpm-label {
+  color: #c5c5f3;
+}
+
+.v-bpm-num {
+  color: #ffffff;
+}
+
+.v-bpm-input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-family: 'FuturaDemiC', sans-serif;
+  font-size: 20px;
+  line-height: 1.2;
+  width: 44px;
+  text-align: center;
+  user-select: text;
+  -moz-appearance: textfield;
+}
+
+.v-bpm-input::-webkit-outer-spin-button,
+.v-bpm-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Сетка из 4 карточек с индивидуальной шириной */
+.v-grid {
+  display: grid;
+  grid-template-columns: 340px 292px 260px 260px;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.v-card {
+  border-radius: 22px;
+  padding: 24px 22px 26px;
+  border: 1px solid #9090ed;
+}
+
+/* Цвета плашек слева направо */
+.v-card:nth-child(1) {
+  background-color: #4d4ddb;
+}
+.v-card:nth-child(2) {
+  background-color: #3e3db7;
+}
+.v-card:nth-child(3) {
+  background-color: #303092;
+}
+.v-card:nth-child(4) {
+  background-color: #303092;
+}
+
+.v-card-title {
+  font-family: 'FuturaDemiC', sans-serif;
+  font-size: 24px;
+  color: #ffffff;
+  margin-bottom: 22px;
+  line-height: 1.2;
+}
+
+.v-param-block {
+  margin-bottom: 20px;
+}
+
+.v-param-block:last-child {
+  margin-bottom: 0;
+}
+
+.v-param-label {
+  font-family: 'FuturaDemiC', sans-serif;
+  font-size: 24px;
+  color: #c5c5f3;
+  text-transform: uppercase;
+  line-height: 1.15;
+  margin-bottom: 2px;
+}
+
+.v-param-value {
+  font-family: 'FuturaDemiC', sans-serif;
+  font-size: 36px;
+  color: #ffffff;
+  line-height: 1.15;
+  margin-bottom: 8px;
+}
+
+/* Кнопка Copy: без hover-эффектов, плавный переход в белый при клике */
+.v-copy-btn {
+  display: inline-block;
+  background-color: #080722;
+  color: #ffffff;
+  border: none;
+  outline: none;
+  border-radius: 999px;
+  padding: 6px 20px;
+  font-family: 'FuturaDemiC', sans-serif;
+  font-size: 20px;
+  line-height: 1.1;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.12s ease;
+}
+
+.v-copy-btn:active {
+  transform: scale(0.94);
+}
+
+.v-copy-btn.copied {
+  background-color: #ffffff;
+  color: #080722;
+}
+
+/* Подвал */
+.v-footer {
+  font-family: 'FuturaDemiC', sans-serif;
+  line-height: 1.35;
+}
+
+.v-status {
+  font-size: 32px;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.v-hint {
+  font-size: 24px;
+  color: #7878ff;
+}

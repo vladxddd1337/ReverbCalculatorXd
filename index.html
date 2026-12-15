@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>ReverbCalculatorXd</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="v-container">
+    <!-- Шапка -->
+    <header class="v-header">
+      <div class="v-logo">
+        <span class="v-logo-white">Reverb</span><span class="v-logo-accent">Calculator</span><span
+          class="v-logo-white">Xd</span>
+      </div>
+      <label class="v-bpm-badge" for="bpm-input">
+        <span class="v-bpm-label">PROJECT BPM:</span>
+        <input id="bpm-input" class="v-bpm-input" type="number" min="20" max="999" step="any" value="128" />
+        <!-- <span class="v-bpm-num">BPM</span> -->
+      </label>
+    </header>
+
+    <!-- 4 карточки пресетов -->
+    <main id="presets-grid" class="v-grid"></main>
+
+    <!-- Подвал -->
+    <footer class="v-footer">
+      <div class="v-status">Click PROJECT BPM to edit • Press Copy to grab value</div>
+      <div class="v-hint">
+        Double-click on PREDELAY or DECAY value<br />
+        in ValhallaVintageVerb and paste (Ctrl+V / Cmd+V)
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+
+</html>
